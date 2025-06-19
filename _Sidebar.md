@@ -1,5 +1,5 @@
 * From Geckolib
-  * Importing to your Project
-  * Rendering entities
+  * Adding RiftLibrary to your project
+  * Adding models to your game
 * From RiftLibrary
   * Dynamic Hitboxes
