@@ -9,6 +9,6 @@
 * [RiftLibrary Armor](https://github.com/bernie-g/geckolib/wiki/Geckolib-Armor-(Geckolib3))
 * [RiftLibrary Projectiles](https://github.com/Rift-Modding-Group/RiftLibrary/wiki/RiftLibrary-Projectiles)
 # Advanced
-* Dynamic Hitboxes
+* [Dynamic Hitboxes](https://github.com/Rift-Modding-Group/RiftLibrary/wiki/Dynamic-Hitboxes)
 * Dynamic Ride Positions
 * Molang
