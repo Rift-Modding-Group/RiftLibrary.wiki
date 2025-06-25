@@ -30,7 +30,7 @@ Once you're happy with your hitboxes, make sure to export them by clicking on "T
 If you want to edit your hitboxes further, click on "Tools > Import Hitboxes"
 
 # Linking to your Entity
-1. The first step to linking hitboxes to your entity is to make them implement [`IMultiHitboxUser`](https://github.com/Rift-Modding-Group/RiftLibrary/blob/main/src/main/java/anightdazingzoroark/riftlib/hitboxLogic/IMultiHitboxUser.java) and `[IAnimatable`](https://github.com/Rift-Modding-Group/RiftLibrary/blob/main/src/main/java/anightdazingzoroark/riftlib/core/IAnimatable.java). 
+1. The first step to linking hitboxes to your entity is to make them implement [`IMultiHitboxUser`](https://github.com/Rift-Modding-Group/RiftLibrary/blob/main/src/main/java/anightdazingzoroark/riftlib/hitboxLogic/IMultiHitboxUser.java) and [`IAnimatable`](https://github.com/Rift-Modding-Group/RiftLibrary/blob/main/src/main/java/anightdazingzoroark/riftlib/core/IAnimatable.java). 
 
 2. In the constructor, add `this.initializeHitboxes(this)`. This method from `IMultiHitboxUser` is what links the hitboxes to the entity.
 
