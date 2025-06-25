@@ -1,3 +1,4 @@
+# Importing Into your Project
 As of the writing of this page, RiftLibrary isn't available on any Maven repository, so it is highly recommended to (compile this project)[https://github.com/Rift-Modding-Group/RiftLibrary] before doing so.
 
 It should be noted that this method hasn't been tested yet (I wrote this based on previous knowledge), so you might need to do a bit of tinkering or you may ask for help on the Discord.
@@ -8,3 +9,8 @@ It should be noted that this method hasn't been tested yet (I wrote this based o
 ```
 compileOnly files("libs/<name of RiftLibrary jar file>.jar")
 ```
+
+# Initializing
+Unlike GeckoLib, RiftLibrary requires you to add two methods in two different stages of initialization, which are:
+* `RiftLib.initializePre()`, to be placed in your `FMLPreInitializationEvent` event
+* `RiftLib.initializeMiddle()`, to be placed in your `FMLInitializationEvent` event
