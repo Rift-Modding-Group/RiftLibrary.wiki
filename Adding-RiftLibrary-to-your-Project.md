@@ -1,5 +1,5 @@
 # Importing Into your Project
-As of the writing of this page, RiftLibrary isn't available on any Maven repository, so it is highly recommended to (compile this project)[https://github.com/Rift-Modding-Group/RiftLibrary] before doing so.
+As of the writing of this page, RiftLibrary isn't available on any Maven repository, so it is highly recommended to [compile this project](https://github.com/Rift-Modding-Group/RiftLibrary) before doing so.
 
 It should be noted that this method hasn't been tested yet (I wrote this based on previous knowledge), so you might need to do a bit of tinkering or you may ask for help on the Discord.
 
