@@ -45,6 +45,7 @@ public class ExampleProjectile extends RiftLibProjectile {
 
 Some other handy methods that you may overwrite include:
 * `canSelfDestroyUponHit()` is for whether or not the projectile must be destroyed upon hitting the ground or an entity. By default it's true.
+* `canRotateVertically()` is for whether or not the projectile must rotate vertically when shot. By default it's true.
 
 # The Renderer
 Rendering a projectile requires you to extend from `GeoProjectileRenderer`, as shown below.
