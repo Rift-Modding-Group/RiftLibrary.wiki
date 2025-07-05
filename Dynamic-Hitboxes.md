@@ -129,3 +129,6 @@ This is where the hitbox linker class is registered.
 ![image](https://github.com/user-attachments/assets/eff9ec70-0e73-4c60-aba1-b988e94188fe)
 
 If you followed the above steps properly, you should get an entity whose hitboxes move dynamically based on animations!
+
+# HWYLA Compat
+By default, if [HWYLA](https://www.curseforge.com/minecraft/mc-mods/hwyla) is in your mods folder, it will also show information about the parent entity, but the information shown will be similar to how info for vanilla mobs is displayed. If your entity has a custom HWYLA handler and you want the hitboxes to be similar to its custom HWYLA handler, you can override the `hitboxUseHWYLA()` method in the entity class and make it return false.
