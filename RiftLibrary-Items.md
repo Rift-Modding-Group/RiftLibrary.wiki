@@ -43,7 +43,7 @@ public class ExampleItem extends Item implements IAnimatable {
 ```
 
 # The Renderer
-Like any other item, you need to assign a renderer to it. It must extend GeoItemRenderer<T>, with T being the item you're making the renderer for. Here's an example renderer class:
+Like any other item, you need to assign a renderer to it. It must extend `GeoItemRenderer<T>`, with T being the item you're making the renderer for. Here's an example renderer class:
 ```java
 public class ExampleItemRenderer extends GeoItemRenderer<ExampleItem> {
     public ExampleItemRenderer() {
