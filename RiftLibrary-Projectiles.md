@@ -7,7 +7,7 @@ Creating a projectile in GeckoLib requires the following steps:
 
 Steps #1 and #2 will not be covered on this page, instead visit their respective links for info. This page will focus on steps #3 and #4
 
-# The Entity Class
+# The Projectile Class
 Unlike entities, blocks, items, or armor, RiftLibrary projectiles require you to extend from [`RiftLibProjectile`](https://github.com/Rift-Modding-Group/RiftLibrary/blob/main/src/main/java/anightdazingzoroark/riftlib/projectile/RiftLibProjectile.java). Here's an example class that shows the result:
 
 ```java
