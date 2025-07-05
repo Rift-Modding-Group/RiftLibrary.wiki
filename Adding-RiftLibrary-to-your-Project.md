@@ -7,7 +7,7 @@ It should be noted that this method hasn't been tested yet (I wrote this based o
 2. Put the compiled .jar file of the mod there
 3. In the dependencies section of your build.gradle file, add the following:
 ```
-compileOnly files("libs/<name of RiftLibrary jar file>.jar")
+compileOnly files("lib/<name of RiftLibrary jar file>.jar")
 ```
 
 # Initializing
