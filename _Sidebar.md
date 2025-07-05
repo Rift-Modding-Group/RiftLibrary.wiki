@@ -3,7 +3,7 @@
 * [Adding RiftLibrary to your Project](https://github.com/Rift-Modding-Group/RiftLibrary/wiki/Adding-RiftLibrary-to-your-Project)
 * [Making Models in Blockbench](https://github.com/bernie-g/geckolib/wiki/Making-Your-Models-(Blockbench))
 * [Making GeoModels](https://github.com/Rift-Modding-Group/RiftLibrary/wiki/Making-GeoModels)
-* [RiftLibrary Entities](https://github.com/bernie-g/geckolib/wiki/Geckolib-Entities-(Geckolib3))
+* [RiftLibrary Entities](https://github.com/Rift-Modding-Group/RiftLibrary/wiki/RiftLibrary-Entities)
 * [RiftLibrary Items](https://github.com/bernie-g/geckolib/wiki/Geckolib-Items-(Geckolib3))
 * [RiftLibrary Blocks](https://github.com/bernie-g/geckolib/wiki/Geckolib-Blocks-(Geckolib3))
 * [RiftLibrary Armor](https://github.com/bernie-g/geckolib/wiki/Geckolib-Armor-(Geckolib3))
