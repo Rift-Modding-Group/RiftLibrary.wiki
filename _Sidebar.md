@@ -5,7 +5,7 @@
 * [Making GeoModels](https://github.com/Rift-Modding-Group/RiftLibrary/wiki/Making-GeoModels)
 * [RiftLibrary Entities](https://github.com/Rift-Modding-Group/RiftLibrary/wiki/RiftLibrary-Entities)
 * [RiftLibrary Items](https://github.com/Rift-Modding-Group/RiftLibrary/wiki/RiftLibrary-Items)
-* [RiftLibrary Blocks](https://github.com/bernie-g/geckolib/wiki/Geckolib-Blocks-(Geckolib3))
+* [RiftLibrary Blocks](https://github.com/Rift-Modding-Group/RiftLibrary/wiki/RiftLibrary-Blocks)
 * [RiftLibrary Armor](https://github.com/bernie-g/geckolib/wiki/Geckolib-Armor-(Geckolib3))
 * [RiftLibrary Projectiles](https://github.com/Rift-Modding-Group/RiftLibrary/wiki/RiftLibrary-Projectiles)
 # Advanced
