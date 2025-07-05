@@ -1,9 +1,9 @@
 # Steps
 Adding dynamic hitboxes to your entity requires the following steps:
-* Creating your hitbox.json file
-* Linking to your Entity
-* Creating a Hitbox Linker class 
-* Registering the Hitbox Linker class
+1. Creating your hitbox.json file
+2. Linking to your Entity
+3. Creating a Hitbox Linker class 
+4. Registering the Hitbox Linker class
 
 # Creating the hitbox.json file
 This step requires you to install the [Blockbench plugin](https://github.com/Rift-Modding-Group/RiftLibrary-Blockbench-Extension) to help visualize the hitboxes.
