@@ -1,7 +1,7 @@
 # Steps
 Creating a projectile in GeckoLib requires the following steps:
 1. [Creating your Blockbench Model](https://github.com/bernie-g/geckolib/wiki/Making-Your-Models-(Blockbench))
-2. [Creating your Geo Model](https://github.com/bernie-g/geckolib/wiki/Geo-Models-(Geckolib3))
+2. [Creating your Geo Model](https://github.com/Rift-Modding-Group/RiftLibrary/wiki/Making-GeoModels)
 3. Creating your entity class
 4. Creating and registering your renderer
 
