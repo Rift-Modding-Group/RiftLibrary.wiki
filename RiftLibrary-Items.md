@@ -6,7 +6,7 @@ Creating an item in RiftLibrary requires the following steps:
 4. Creating and registering your renderer
 5. Creating your item model
 
-Steps #1 and #2 will not be covered on this page, instead visit their respective links for info. This page will focus on steps #3, #4, and #5. It also assumes that you have already made an item registry class. In case you somehow don't know or forgot, [here's a quick example](https://github.com/Rift-Modding-Group/RiftLibrary/blob/main/src/main/java/anightdazingzoroark/example/registry/ItemRegistry.java) from the example mod.
+Steps #1 and #2 will not be covered on this page, instead visit their respective links for info. This page will focus on steps #3, #4, and #5. It also assumes that you have already made an item registry class. In case you somehow don't know or forgot, [here's a quick example](https://github.com/Rift-Modding-Group/RiftLibrary/blob/main/src/main/java/anightdazingzoroark/example/registry/ItemRegistry.java) from the example mod. For the purposes of this tutorial, assume that `ItemRegistry` is where the variable associated with the item is in, and `EXAMPLE_ITEM` is a static final `Item` variable that is an instance of `ExampleItem`.
 
 # The Item Class
 The first step is to implement the [`IAnimatable`](https://github.com/Rift-Modding-Group/RiftLibrary/blob/main/src/main/java/anightdazingzoroark/riftlib/core/IAnimatable.java) interface on your item class, and override the two methods your IDE may ask you to. These methods are:
