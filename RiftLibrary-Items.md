@@ -1,5 +1,5 @@
 # Steps
-Creating an entity in RiftLibrary requires the following steps:
+Creating an item in RiftLibrary requires the following steps:
 1. [Creating your Blockbench Model](https://github.com/bernie-g/geckolib/wiki/Making-Your-Models-(Blockbench))
 2. [Creating your Geo Model](https://github.com/Rift-Modding-Group/RiftLibrary/wiki/Making-GeoModels)
 3. Creating your item class
