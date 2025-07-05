@@ -6,7 +6,7 @@ Creating a block in RiftLibrary requires the following steps:
 4. Creating your tile entity classes
 5. Creating and registering your renderer
 
-Steps #1 and #2 will not be covered on this page, instead visit their respective links for info. This page will focus on steps #3 and #4.
+Steps #1 and #2 will not be covered on this page, instead visit their respective links for info. This page will focus on steps #3, #4, and #5.
 
 # The Block Class
 As far as Minecraft is concerned, blocks on their own are static objects, so their default models cannot be animated, unless you're somehow crazy enough to create each frame of its animation as a different model and put them all in one file in the `resources/models/block/` folder (god forbid). Hence, animating models is handled through tile entities.
