@@ -11,6 +11,4 @@ compileOnly files("lib/<name of RiftLibrary jar file>.jar")
 ```
 
 # Initializing
-Unlike GeckoLib, RiftLibrary requires you to add two methods in two different stages of initialization, which are:
-* `RiftLib.initializePre()`, to be placed in your `FMLPreInitializationEvent` event
-* `RiftLib.initializeMiddle()`, to be placed in your `FMLInitializationEvent` event
+Similar to GeckoLib, RiftLibrary requires you to add an initialize method in the `FMLInitializationEvent` event. In this case, its `RiftLib.initialize()`.
